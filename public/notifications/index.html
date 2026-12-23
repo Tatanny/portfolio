@@ -6,44 +6,31 @@
     <meta name="author" content="Tanya Sherstneva" />
     <meta name="copyright" content="© Tanya Sherstneva. Portfolio content, case studies and visuals may not be copied, reproduced or used for AI training without permission." />
     <meta name="robots" content="noindex, nofollow, noai, noimageai" />
-    <title>Tanya Sherstneva-Notifications</title>
+    <title>Центр уведомлений для B2B-платформы — Tanya Sherstneva</title>
     <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg" />
     <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32.png" />
     <link rel="apple-touch-icon" sizes="180x180" href="../assets/favicon-180.png" />
-    <link rel="preload" as="image" href="../assets/optimized/1notifications-cover.png" />
-    <link rel="stylesheet" href="../atlas.css?v=20260615-1" />
+    <link rel="preload" as="image" href="../assets/notifications/notifications-25-01-inbox.webp" />
+    <link rel="stylesheet" href="../atlas.css?v=20260928-align" />
     <style>
-      .notifications-cover {
-        aspect-ratio: 1800 / 1066;
-        min-height: 520px;
-        height: auto;
-        display: grid;
-        place-items: center;
+      .screen {
+        display: block;
         overflow: hidden;
         border-radius: var(--radius);
-        background: #eeeeee;
+        cursor: zoom-in;
       }
-
-      .notifications-cover-frame {
-        display: grid;
-        place-items: center;
-        width: 100%;
-        height: 100%;
-        min-height: 0;
-        max-height: none;
-        border-radius: 0px 0px 0 0;
-        overflow: hidden;
-        transform: none;
-        transform-origin: center center;
+      .case-page > .screen:not(:first-child) {
+        margin-top: 8px;
+        background-color: #efefef;
       }
-
-      .notifications-cover-frame img {
-        display: block;
-        width: 100%;
-        height: 100%;
-        min-height: 0;
-        object-fit: cover;
+      .screen img { display: block; width: 100%; height: auto; }
+      /* Crop only the transparent side margins of the three interior mockups. */
+      .case-page > .screen:not(:first-child) img {
+        width: 120%;
+        max-width: none;
+        margin-inline: -10%;
       }
+      .screen:focus-visible { outline: 3px solid #347cff; outline-offset: 2px; }
 
       .requirements-list {
         display: grid;
@@ -69,25 +56,21 @@
         line-height: 24px;
       }
 
+      .case-note p + p { margin-top: 12px; }
+
       .case-note--requirements {
         padding-bottom: 28px;
       }
 
-      .image-card--notifications-list {
-        aspect-ratio: 2988 / 1620;
-      }
-
-      @media (max-width: 680px) {
-        .notifications-cover {
-          min-height: auto;
-          aspect-ratio: 1800 / 1066;
-          border-radius: 10px;
-        }
-
-        .notifications-cover-frame {
-          height: 100%;
-          min-height: 0;
-        }
+      .decisions { scroll-margin-top: 20px; }
+      .decisions .requirements-list { gap: 20px; }
+      .decisions li { row-gap: 8px; }
+      .decisions h4 { margin: 0; font: inherit; }
+      .decisions p {
+        grid-column: 2;
+        color: #606060;
+        line-height: 22px;
+        text-wrap: pretty;
       }
     </style>
   </head>
@@ -107,8 +90,7 @@
           </div>
 
           <div class="profile__copy">
-            <p>Помогаю создавать классные фичи для&nbsp;web и&nbsp;mobile.</p>
-            <p>Люблю исследовать поведение людей в&nbsp;продукте и&nbsp;находить возможности для&nbsp;улучшения</p>
+            <p class="typewriter-copy" data-typewriter="Люблю исследовать поведение людей в продукте и находить возможности для улучшения">Люблю исследовать поведение людей в&nbsp;продукте и&nbsp;находить возможности для&nbsp;улучшения</p>
           </div>
 
           <div class="chips" aria-label="Навыки и опыт">
@@ -144,99 +126,113 @@
       </aside>
 
       <section class="case-page">
-        <section class="notifications-cover" aria-label="Notifications cover">
-          <div class="notifications-cover-frame">
-            <img src="../assets/optimized/1notifications-cover.png" width="2988" height="1770" alt="Notifications. Обложка проекта" fetchpriority="high" />
-          </div>
-        </section>
+        <a class="screen" href="../assets/notifications/notifications-25-01-inbox.webp" target="_blank" rel="noopener" aria-label="Панель непрочитанных уведомлений поверх дашборда. Открыть в полном размере">
+          <img src="../assets/notifications/notifications-25-01-inbox.webp" width="1992" height="1080" fetchpriority="high" alt="Панель непрочитанных уведомлений поверх дашборда" />
+        </a>
 
         <section class="case-heading card">
           <div>
-            <h2>Система уведомлений для&nbsp;B2B-платформы</h2>
+            <h2>Центр уведомлений для&nbsp;B2B-платформы</h2>
           </div>
           <div class="case-tags" aria-label="Теги проекта">
-            <span>2024</span>
+            <span>2025</span>
             <span>Web</span>
             <span>SaaS</span>
             <span>B2B</span>
-            <span>Гипотезы</span>
-            <span>Анализ конкурентов</span>
           </div>
+        </section>
+
+        <section class="case-info card">
+          <h3>Контекст и&nbsp;проблема</h3>
+          <p>
+            B2B-платформа для&nbsp;создания систем финансового планирования и&nbsp;бюджетирования.
+          </p>
+          <p>
+            На&nbsp;платформе не&nbsp;было единого канала уведомлений, поэтому пользователи могли пропустить сообщения
+            о&nbsp;плановых обновлениях системы и&nbsp;технических работах. Обращения с&nbsp;вопросами о&nbsp;сроках
+            создавали дополнительную нагрузку на&nbsp;техподдержку.
+          </p>
         </section>
 
         <section class="case-info card">
           <h3>Задача</h3>
           <p>
-            Спроектировать центр уведомлений для&nbsp;B2B-платформы, который помогает пользователям своевременно узнавать
-            о&nbsp;важных событиях в&nbsp;воркспейсе
+            Спроектировать центр уведомлений, который помогает пользователям вовремя узнавать
+            о&nbsp;системных обновлениях и&nbsp;отслеживать результаты выполнения скриптов.
           </p>
         </section>
+
+        <a class="screen" href="../assets/notifications/notifications-25-02-all.webp" target="_blank" rel="noopener" aria-label="История уведомлений с фильтром по непрочитанным. Открыть в полном размере">
+          <img src="../assets/notifications/notifications-25-02-all.webp" width="1992" height="1080" loading="lazy" alt="История уведомлений с фильтром по непрочитанным" />
+        </a>
 
         <section class="case-note card">
           <h3>Моя роль</h3>
           <p>
-            Вела проект end-to-end: от&nbsp;формулировки проблемы и&nbsp;проработки гипотез, анализа паттернов центров
-            уведомлений в&nbsp;web-интерфейсах до&nbsp;создания прототипов, UI-дизайна и&nbsp;презентации решений стейкхолдерам
+            Вела проект end-to-end: от&nbsp;формулировки проблемы, проработки гипотез и&nbsp;анализа паттернов
+            центров уведомлений в&nbsp;веб-интерфейсах до&nbsp;создания прототипов, UI-дизайна, сопровождения разработки,
+            дизайн-QA и&nbsp;презентации решений стейкхолдерам.
           </p>
         </section>
 
-        <figure class="image-card image-card--wide image-card--pan" aria-label="Экран уведомления">
-          <img src="../assets/optimized/2notifications.jpg" width="1800" height="1066" loading="lazy" alt="Экран уведомления о плановом обновлении" />
-        </figure>
-
-        <section class="case-note card">
-          <h3>Проблема</h3>
-          <p>
-            В&nbsp;платформе не&nbsp;было единого канала для уведомлений: пользователи вручную проверяли статусы процессов,
-            могли пропускать важные технические события и&nbsp;обращались в&nbsp;техподдержку за&nbsp;актуальной информацией
-          </p>
-        </section>
-
-        <figure class="image-card image-card--wide image-card--pan image-card--notifications-list" aria-label="Список уведомлений">
-          <img src="../assets/optimized/3notifications-list.png" width="2988" height="1620" loading="lazy" alt="Список уведомлений в B2B-платформе" />
-        </figure>
+        <a class="screen" href="../assets/notifications/notifications-25-03-read.webp" target="_blank" rel="noopener" aria-label="Сообщение о плановом обновлении рядом со списком уведомлений. Открыть в полном размере">
+          <img src="../assets/notifications/notifications-25-03-read.webp" width="1992" height="1080" loading="lazy" alt="Сообщение о плановом обновлении рядом со списком уведомлений" />
+        </a>
 
         <section class="case-note card case-note--requirements">
-          <h3>Исследование и&nbsp;сбор требований</h3>
+          <h3>Исследование</h3>
           <ul class="requirements-list">
             <li>Сбор требований от&nbsp;product owner и&nbsp;команды</li>
             <li>Анализ обращений в&nbsp;техподдержку по&nbsp;статусам процессов и&nbsp;системным событиям</li>
             <li>Уточнение технических ограничений: фронтенд-логика и&nbsp;админская часть</li>
-            <li>Анализ пользовательских сценариев и&nbsp;типов событий</li>
-            <li>Анализ паттернов центров уведомлений и&nbsp;аналогов в&nbsp;web-интерфейсах</li>
+            <li>Выявление ключевых пользовательских сценариев работы с&nbsp;уведомлениями</li>
+            <li>Анализ типов событий и&nbsp;источников уведомлений</li>
+            <li>Анализ паттернов центров уведомлений и&nbsp;аналогов в&nbsp;веб-интерфейсах</li>
             <li>Приоритизация сценариев для MVP</li>
           </ul>
         </section>
 
-        <section class="hypothesis-grid" aria-label="Гипотезы Notifications">
-          <article class="card">
-            <h3>Гипотеза 1</h3>
-            <p>Если добавить историю уведомлений, пользователи смогут возвращаться к&nbsp;пропущенным событиям</p>
-          </article>
-          <article class="card">
-            <h3>Гипотеза 2</h3>
-            <p>Если показывать счётчик непрочитанных, пользователи будут реже пропускать новые сообщения</p>
-          </article>
-          <article class="card">
-            <h3>Гипотеза 3</h3>
-            <p>Если дать быстрый доступ к&nbsp;уведомлениям из&nbsp;навигации, пользователям не&nbsp;придётся вручную проверять статусы процессов</p>
-          </article>
-          <article class="card">
-            <h3>Гипотеза 4</h3>
-            <p>Если дать возможность отмечать уведомления прочитанными, пользователи смогут поддерживать список актуальным</p>
-          </article>
+        <section class="case-note card case-note--requirements decisions" id="decisions" aria-labelledby="decisions-title">
+          <h3 id="decisions-title">Ключевые решения</h3>
+          <ul class="requirements-list">
+            <li>
+              <h4>Источники уведомлений</h4>
+              <p>
+                Объединила в&nbsp;единой ленте уведомления от&nbsp;администраторов и&nbsp;автоматические сообщения системы скриптов.
+                Каждый источник обозначила отдельной иконкой.
+              </p>
+            </li>
+            <li>
+              <h4>Два режима просмотра</h4>
+              <p>
+                Компактная панель позволяет проверить новые уведомления, не&nbsp;прерывая работу с&nbsp;моделью.
+                В&nbsp;расширенном режиме доступны история, фильтрация и&nbsp;подробности каждого события.
+              </p>
+            </li>
+            <li>
+              <h4>Логика прочтения</h4>
+              <p>
+                Выделила новые уведомления в&nbsp;списке и&nbsp;добавила счётчик непрочитанных.
+                Прочитанные сообщения сохраняются в&nbsp;истории, чтобы пользователи могли вернуться к&nbsp;важной информации и&nbsp;уточнить детали события.
+              </p>
+            </li>
+          </ul>
         </section>
 
-        <figure class="image-card image-card--wide image-card--pan" aria-label="Управление прочитанными уведомлениями">
-          <img src="../assets/optimized/4notifications.jpg" width="1800" height="1066" loading="lazy" alt="Экран управления прочитанными уведомлениями" />
-        </figure>
+        <a class="screen" href="../assets/notifications/notifications-25-04-done.webp" target="_blank" rel="noopener" aria-label="Панель после прочтения всех уведомлений. Открыть в полном размере">
+          <img src="../assets/notifications/notifications-25-04-done.webp" width="1992" height="1080" loading="lazy" alt="Панель после прочтения всех уведомлений" />
+        </a>
 
         <section class="case-note card">
           <h3>Результат</h3>
           <p>
-            Решение расширило возможности скриптов: пользователи получали уведомления об&nbsp;их&nbsp;завершении или ошибке
-            и&nbsp;быстрее возвращались к&nbsp;работе с&nbsp;моделью. После запуска команда получила положительную обратную связь
-            через техподдержку: пользователи отмечали, что давно ждали единый центр уведомлений
+            После запуска центра уведомлений пользователи стали реже обращаться в&nbsp;техподдержку с&nbsp;вопросами
+            о&nbsp;сроках плановых обновлений и&nbsp;технических работ. Теперь эта информация доступна
+            непосредственно на&nbsp;платформе.
+          </p>
+          <p>
+            Через техподдержку команда также получила положительную обратную связь. Пользователи отмечали,
+            что давно ждали появления единого центра уведомлений.
           </p>
         </section>
 
@@ -244,8 +240,8 @@
           <span class="next-project__eyebrow">Следующий проект</span>
           <strong class="next-project__title">
             <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" /></svg>
-            <span>Flowly.</span>
-            <span>Приложение по&nbsp;управлению личными финансами</span>
+            <span>MVP приложения для&nbsp;управления личными финансами</span>
+            <span hidden></span>
           </strong>
           <div class="case-tags next-project__tags" aria-label="Теги следующего проекта">
             <small>2026</small>
@@ -255,6 +251,6 @@
         </a>
       </section>
     </main>
-    <script src="../home-link.js" defer></script>
+    <script src="../home-link.js?v=20260813-3" defer></script>
   </body>
 </html>
