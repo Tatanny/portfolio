@@ -566,6 +566,7 @@ p {
 }
 
 .image-card--wide {
+  cursor: zoom-in;
   width: 100%;
   margin-top: 8px;
   aspect-ratio: 1800 / 1066;
@@ -582,7 +583,7 @@ p {
 .image-card--wide img {
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  object-fit: contain;
   filter: none;
 }
 
@@ -863,7 +864,7 @@ p {
     max-width: 100%;
   }
 
-  .image-card img {
+  .image-card:not(.image-card--wide) img {
     width: min(68%, 300px);
   }
 
@@ -873,6 +874,7 @@ p {
 
   .image-card--pan {
     display: block;
+    justify-items: start;
     aspect-ratio: auto;
     overflow-x: auto;
     overflow-y: hidden;
