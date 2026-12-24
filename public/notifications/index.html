@@ -11,13 +11,13 @@
     <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32.png" />
     <link rel="apple-touch-icon" sizes="180x180" href="../assets/favicon-180.png" />
     <link rel="preload" as="image" href="../assets/notifications/notifications-25-01-inbox.webp" />
-    <link rel="stylesheet" href="../atlas.css?v=20260928-align" />
+    <link rel="stylesheet" href="../atlas.css?v=static-screens-1" />
     <style>
       .screen {
         display: block;
         overflow: hidden;
         border-radius: var(--radius);
-        cursor: zoom-in;
+        margin: 0;
       }
       .case-page > .screen:not(:first-child) {
         margin-top: 8px;
@@ -30,7 +30,6 @@
         max-width: none;
         margin-inline: -10%;
       }
-      .screen:focus-visible { outline: 3px solid #347cff; outline-offset: 2px; }
 
       .requirements-list {
         display: grid;
@@ -128,9 +127,9 @@
       </aside>
 
       <section class="case-page">
-        <a class="screen" href="../assets/notifications/notifications-25-01-inbox.webp" target="_blank" rel="noopener" aria-label="Панель непрочитанных уведомлений поверх дашборда. Открыть в полном размере">
+        <figure class="screen">
           <img src="../assets/notifications/notifications-25-01-inbox.webp" width="1992" height="1080" fetchpriority="high" alt="Панель непрочитанных уведомлений поверх дашборда" />
-        </a>
+        </figure>
 
         <section class="case-heading card">
           <div>
@@ -164,9 +163,9 @@
           </p>
         </section>
 
-        <a class="screen" href="../assets/notifications/notifications-25-02-all.webp" target="_blank" rel="noopener" aria-label="История уведомлений с фильтром по непрочитанным. Открыть в полном размере">
+        <figure class="screen">
           <img src="../assets/notifications/notifications-25-02-all.webp" width="1992" height="1080" loading="lazy" alt="История уведомлений с фильтром по непрочитанным" />
-        </a>
+        </figure>
 
         <section class="case-note card">
           <h3>Моя роль</h3>
@@ -177,9 +176,9 @@
           </p>
         </section>
 
-        <a class="screen" href="../assets/notifications/notifications-25-03-read.webp" target="_blank" rel="noopener" aria-label="Сообщение о плановом обновлении рядом со списком уведомлений. Открыть в полном размере">
+        <figure class="screen">
           <img src="../assets/notifications/notifications-25-03-read.webp" width="1992" height="1080" loading="lazy" alt="Сообщение о плановом обновлении рядом со списком уведомлений" />
-        </a>
+        </figure>
 
         <section class="case-note card case-note--requirements">
           <h3>Исследование</h3>
@@ -221,9 +220,9 @@
           </ul>
         </section>
 
-        <a class="screen" href="../assets/notifications/notifications-25-04-done.webp" target="_blank" rel="noopener" aria-label="Панель после прочтения всех уведомлений. Открыть в полном размере">
+        <figure class="screen">
           <img src="../assets/notifications/notifications-25-04-done.webp" width="1992" height="1080" loading="lazy" alt="Панель после прочтения всех уведомлений" />
-        </a>
+        </figure>
 
         <section class="case-note card">
           <h3>Результат</h3>

@@ -566,7 +566,6 @@ p {
 }
 
 .image-card--wide {
-  cursor: zoom-in;
   width: 100%;
   margin-top: 8px;
   aspect-ratio: 1800 / 1066;
