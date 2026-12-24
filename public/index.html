@@ -13,7 +13,7 @@
     <link rel="preload" as="image" href="assets/project-flowly-cover-left.webp" media="(min-width: 681px)" />
     <link rel="preload" as="image" href="assets/project-flowly-cover-right.webp" media="(min-width: 681px)" />
     <link rel="preload" as="image" href="assets/optimized/mobile-cover-flowly.jpg" media="(max-width: 680px)" />
-    <link rel="stylesheet" href="styles.css?v=notifications-6" />
+    <link rel="stylesheet" href="styles.css?v=notifications-7" />
     <link rel="stylesheet" href="assets/winter/avatar.css" />
     <script src="assets/winter/snow.js" defer></script>
   </head>
@@ -126,7 +126,45 @@
         <article class="project project--notifications" id="notifications">
           <a class="project-media-grid project-media-link notifications-hover-zone" href="/notifications" aria-label="Открыть проект «Центр уведомлений для B2B-платформы»">
             <div class="project-media-slot project-media-slot--cover project-media-slot--notifications">
-              <img src="assets/notifications/notifications-25-01-inbox.webp" width="1992" height="1080" alt="Панель непрочитанных уведомлений поверх дашборда" loading="lazy" />
+              <!-- Screen, bezel and camera share the 996 px cover grid. The lower edge stays outside the crop. -->
+              <svg class="notifications-cover-mockup" viewBox="0 0 996 540" role="img" aria-label="Центр уведомлений на экране ноутбука" focusable="false">
+                <defs>
+                  <linearGradient id="laptop-rim">
+                    <stop stop-color="#777982"/><stop offset=".005" stop-color="#c5c6cb"/>
+                    <stop offset=".016" stop-color="#fff"/><stop offset=".036" stop-color="#a3a4ab"/>
+                    <stop offset=".17" stop-color="#dedfe5"/><stop offset=".68" stop-color="#f0f1f8"/>
+                    <stop offset=".964" stop-color="#a3a4ab"/><stop offset=".984" stop-color="#fff"/>
+                    <stop offset=".995" stop-color="#c5c6cb"/><stop offset="1" stop-color="#777982"/>
+                  </linearGradient>
+                  <linearGradient id="laptop-glass" x2=".95" y2=".6">
+                    <stop stop-color="#29292b"/><stop offset=".33" stop-color="#111113"/>
+                    <stop offset=".55" stop-color="#0b0b0d"/><stop offset="1" stop-color="#171719"/>
+                  </linearGradient>
+                  <radialGradient id="laptop-lens">
+                    <stop stop-color="#52749c"/><stop offset=".33" stop-color="#1b3252"/><stop offset=".6" stop-color="#0b0c1a"/>
+                    <stop offset=".85" stop-color="#050508"/><stop offset="1" stop-color="#343435"/>
+                  </radialGradient>
+                  <clipPath id="screen-area">
+                    <rect x="44" y="44" width="908" height="542" rx="12"/>
+                  </clipPath>
+                  <clipPath id="address-area">
+                    <rect x="330" y="47" width="338" height="30"/>
+                  </clipPath>
+                </defs>
+                <rect class="laptop-rim" x="32" y="32" width="932" height="566" rx="24" fill="url(#laptop-rim)" stroke="#565960" stroke-width=".8"/>
+                <rect x="34" y="34" width="928" height="562" rx="22" fill="#121214" stroke="#424347" stroke-width=".8"/>
+                <rect x="36" y="36" width="924" height="558" rx="20" fill="url(#laptop-glass)" stroke="#050506"/>
+                <circle cx="498" cy="38.75" r="3.3" fill="#070708"/>
+                <circle cx="498" cy="38.75" r="2.35" fill="url(#laptop-lens)"/>
+                <circle cx="497.5" cy="38" r=".48" fill="#7582a1"/>
+                <g class="laptop-screen" clip-path="url(#screen-area)">
+                  <image id="inbox-ui" href="assets/notifications/notifications-25-01-inbox.webp" x="0" y="4" width="996" height="540"/>
+                  <!-- Align just the Safari address field with the camera. All dashboard geometry stays intact. -->
+                  <g clip-path="url(#address-area)">
+                    <use href="#inbox-ui" x="-26"/>
+                  </g>
+                </g>
+              </svg>
             </div>
           </a>
 
